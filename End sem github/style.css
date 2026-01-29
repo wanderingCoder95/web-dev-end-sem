@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #efefef;
+}
+
+header {
+    height: 15vh;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0A1D37;
+    color: white;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #113a72;
+    height: 5vh;
+    padding: 5px;
+}
+
+nav ul {
+    display: flex;
+}
+
+nav ul li {
+    margin: 0 35px;
+    list-style: none;
+}
+
+nav ul li a {
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s color;
+}
+
+nav ul li a:hover {
+    color: lightgrey;
+}
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    padding: 50px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 50px;
+}
+
+main h1 {
+    font-size: 1.9rem;
+}
+
+section {
+    height: auto;
+}
+
+/*Student Details*/
+
+#studentDetails input {
+    display: block;
+    font-size: 15px;
+    margin: 20px 0;
+    width: 100%;
+    padding: 10px;
+}
+
+#studentDetails {
+    text-align: left;
+}
+
+#studentDetails h1 {
+    text-align: center;
+}
+
+#studentDetails button {
+    text-align: left;
+    font-weight: bold;
+    color: white;
+    outline: none;
+    border: none;
+    background-color: #007bff;
+    cursor: pointer;
+    padding: 10px 15px;
+}
+
+#output {
+    margin: 15px 0;
+    font-weight: bold;
+    color: green;
+}
+
+#circularDiv {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    background-color: red;
+    margin: 10px auto;
+    transition: background 0.2s;
+}
+
+#textReversal {
+    text-align: left;
+}
+
+#textReversal h1 {
+    text-align: center;
+}
+
+#textReversal form {
+    text-align: left;
+}
+
+#textReversal input {
+    display: block;
+    font-size: 15px;
+    margin: 10px 0;
+    width: 100%;
+    padding: 10px;
+}
+
+#textReversal button {
+    font-weight: bold;
+    color: white;
+    outline: none;
+    border: none;
+    background-color: #007bff;
+    cursor: pointer;
+    padding: 10px 15px;
+}
+
+/*imageGallery*/
+
+#imageGallery {
+    width: 100%;
+}
+
+#imageGallery .image-container {
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#imageGallery img {
+    height: 300px;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+#output2 {
+    margin-top: 10px;
+}
+
+#Slider {
+    width: 100%;
+}
+
+.slides {
+    margin-top: 20px;
+}
+
+#slide-image {
+    height: 400px;
+    width: 400px;
+}
+
+footer {
+    background-color: #0c2d48;
+    height: 8vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+}

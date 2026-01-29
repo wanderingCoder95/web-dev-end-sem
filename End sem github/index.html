@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- This is the improved version of the html with the suggested changes -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>End sem exam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>B.Tech 2nd Sem Web Development Exam</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#studentDetails">Form</a></li>
+            <li><a href="#colorChangingCircle">Circle Color Change</a></li>
+            <li><a href="#textReversal">Text Interval</a></li>
+            <li><a href="#imageGallery">Images</a></li>
+            <li><a href="#Slider">Slider</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="studentDetails" class="formdiv">
+            <h1>Student details Form</h1>
+            <input id="name" type="text" placeholder="Enter name">
+            <input id="number2" type="number" placeholder="Enter Roll Number">
+            <button onclick="displayDetails()">Submit</button>
+            <div id="output"></div>
+        </section>
+
+        <section id="colorChangingCircle">
+            <h1>Color Changing Circle(Click the Circle)</h1>
+            <div id="circularDiv" onclick="changeColor()">
+            </div>
+        </section>
+
+        <section id="textReversal">
+            <h1>Reversable Text</h1>
+            <input id="reversableText" type="text" placeholder="Enter any Text">
+            <button onclick="reverseText()">Reverse</button>
+            <div id="output2"></div>
+        </section>
+
+        <section id="imageGallery">
+            <h1>Image Gallery</h1>
+            <div class="image-container">
+                <img src="email.jpg" alt="">
+                <img src="expeirence.png" alt="">
+                <img src="img.jpg" alt="">
+            </div>
+        </section>
+
+        <section id="Slider">
+            <h1>Image Slider</h1>
+            <div class="slides">
+                <img src="project_cover_image.jpeg" alt="" id="slide-image">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&#169; 2025 BTech Second Semester Web Development Exam</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
